@@ -1,0 +1,6 @@
+{
+  "name": "Kiteward",
+  "description": "A sunlit 2D grapple-glider and sky-lantern adventure across six handcrafted chapters and an endless skyway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
